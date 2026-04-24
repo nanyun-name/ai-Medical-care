@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+dist/
+.DS_Store
+*.log
+.vscode/*
+!.vscode/launch.json
+ai-vue/node_modules/
+server/node_modules/
